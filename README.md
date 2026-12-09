@@ -46,9 +46,5 @@ Esta página es parte de mi proceso de aprendizaje. Me interesa comprobar siempr
 📧 angeldiazfernandez235@gmail.com
 ```
 
-Antes de subirlo, revisa estos puntos:
 
-- **Enlaces:** en tu HTML los enlaces no tienen `https://`, así que el navegador los trata como rutas relativas y no llevan a la web. Corrígelos en `index.html` (`href="https://tuentrenadorvirtualweb.lovable.app"`), y el README ya los tiene bien.
-- **Imagen:** en el HTML aparece `luna en la playa.jpg` con espacios. Renómbrala como `luna_en_la_playa.jpg` y actualiza la ruta, para que coincida con la estructura del README.
-- **Errores del HTML:** en el código hay algunos fallos que conviene corregir antes de publicar. Por ejemplo, `<meta-charset>` debería ser `<meta charset="UTF-8">`, `<meta name=viewport"...">` tiene una comilla de más y falta, `lan="es"` debería ser `lang="es"`, y `<p style="...font-size:24">` necesita `px` y el `;` final. Tus comillas de apertura (`"Me llamo...`) también sobran en el texto.
-- **Tu dirección de correo** aparece en la web. Si no quieres que sea pública, bórrala tanto de la página como del README.
+
