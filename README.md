@@ -3,7 +3,7 @@
 
 Página web sencilla creada con **HTML** y estilos básicos con **CSS**, como parte de mi aprendizaje de programación desde cero.
 
-🔗 **Web publicada:** `https://angeldiaztev/QUE-LA-FUERZA-ME-ACOMPA-E.github.io/`
+🔗 **Web publicada:** `https://github.com/angeldiaztev/QUE-LA-FUERZA-ME-ACOMPA-E/blob/main/web%20imagen.html
 
 ## Contenido de la página
 
