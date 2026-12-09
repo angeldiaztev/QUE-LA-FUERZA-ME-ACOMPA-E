@@ -3,7 +3,7 @@
 
 Página web sencilla creada con **HTML** y estilos básicos con **CSS**, como parte de mi aprendizaje de programación desde cero.
 
-🔗 **Web publicada:** `https://tu-usuario.github.io/`
+🔗 **Web publicada:** `https://angeldiaztev.github.io/`
 
 ## Contenido de la página
 
