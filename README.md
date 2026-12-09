@@ -33,8 +33,7 @@ Página web sencilla creada con **HTML** y estilos básicos con **CSS**, como pa
 
 ## Aprendizajes
 
-Esta página es parte de mi proceso de aprendizaje. Me interesa comprobar siempre lo que la IA genera, como se ve en la imagen de ejemplo.
-
+Esta página es parte de mi proceso de aprendizaje de programacion y diseño web. Recientemente he realizado una formacion de IA aplicada a la empresa (de ahí la temática de la web) y ver que podia crear webs y aplicaciones sin conocer nada de código, me dejo con la sensacion de hacer la casa sin saber construir. Por ese motivo me estoy sumergiendo en este camino de aprendizaje donde espero que la fuerza y el código me acompañen.
 ## Enlaces de interés
 
 - [Mi primera APP con IA](https://tuentrenadorvirtualweb.lovable.app)
